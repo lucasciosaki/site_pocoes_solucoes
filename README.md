@@ -19,7 +19,7 @@ O backend segue o padrão MVC (Model-Controller-Route) de forma desacoplada do f
 
 ## Como Executar o Projeto
 
-Instale as dependências na pasta raiz `atv-2`:
+Instale as dependências na pasta raiz:
 
 ```bash
 npm install
