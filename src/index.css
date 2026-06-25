@@ -1,0 +1,113 @@
+
+:root {
+  /* Paleta Escura Sóbria */
+  --bg-primary: #0a0812;      /* Fundo da página - roxo escuro místico */
+  --bg-secondary: #141120;    /* Fundo dos painéis e cards */
+  --bg-tertiary: #1b172a;     /* Fundo de inputs e hover */
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-focus: #b58900;    /* Dourado para foco */
+  
+  /* Cores de Texto */
+  --text-primary: #e2e1e7;    /* Texto principal claro */
+  --text-secondary: #9c99a6;  /* Subtítulos e textos menores */
+  --text-muted: #6e6b7a;     /* Detalhes desativados ou secundários */
+  
+  /* Cores de Destaque */
+  --gold: #d4af37;            /* Dourado para moedas e prêmios */
+  --gold-glow: rgba(212, 175, 55, 0.25);
+  --purple: #9b5de5;          /* Roxo místico */
+  --purple-glow: rgba(155, 93, 229, 0.3);
+  --danger: #ef233c;          /* Vermelho para exclusão/erro */
+  --success: #38b000;         /* Verde para sucesso */
+  --warning: #f77f00;         /* Laranja para alertas */
+
+  --font-classic: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-classic);
+  font-size: 16px;
+  line-height: 1.6;
+  
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(155, 93, 229, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 45%);
+  background-attachment: fixed;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Títulos arcanos */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-classic);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 1.5px solid var(--gold);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-bottom: 1.2rem;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #fff;
+}
+
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-secondary);
+  border: 2px solid var(--bg-primary);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
